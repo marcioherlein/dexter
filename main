@@ -1,0 +1,22 @@
+app/
+  api/
+    chat/
+      route.ts
+    health/
+      route.ts
+  globals.css
+  layout.tsx
+  page.tsx
+
+components/
+  Chat.tsx
+
+lib/
+  sse.ts
+
+scripts/
+  postinstall.js
+
+next-env.d.ts
+next.config.mjs
+vercel.json
